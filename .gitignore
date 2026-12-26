@@ -1,0 +1,16 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

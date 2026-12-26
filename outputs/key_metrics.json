@@ -1,0 +1,82 @@
+{
+  "data_quality": {
+    "rows": 9994,
+    "columns": 30,
+    "date_min": "2015-01-03",
+    "date_max": "2018-12-30",
+    "null_counts": {
+      "Postal Code": 11
+    },
+    "exact_duplicate_line_items_excl_row_id": 1,
+    "returns_rows": 800,
+    "unique_returned_order_ids": 296,
+    "people_rows": 4
+  },
+  "overall": {
+    "total_sales": 2297200.86,
+    "total_profit": 286397.02,
+    "profit_margin_pct": 12.47,
+    "unique_orders": 5009,
+    "unique_customers": 793,
+    "total_quantity": 37873,
+    "avg_order_value": 458.61,
+    "avg_ship_days": 3.96,
+    "returned_line_items": 800,
+    "returned_line_rate_pct": 8.0,
+    "returned_unique_orders": 296,
+    "returned_order_rate_pct": 5.91,
+    "returned_sales": 180504.28
+  },
+  "q1_categories": {
+    "Furniture": {
+      "sales": 741999.8,
+      "sales_share_pct": 32.3,
+      "profit": 18451.27,
+      "profit_share_pct": 6.44,
+      "margin_pct": 2.49
+    },
+    "Office Supplies": {
+      "sales": 719047.03,
+      "sales_share_pct": 31.3,
+      "profit": 122490.8,
+      "profit_share_pct": 42.77,
+      "margin_pct": 17.04
+    },
+    "Technology": {
+      "sales": 836154.03,
+      "sales_share_pct": 36.4,
+      "profit": 145454.95,
+      "profit_share_pct": 50.79,
+      "margin_pct": 17.4
+    }
+  },
+  "q2_discounts": {
+    "pearson_r_discount_vs_margin": -0.8645,
+    "pearson_r_discount_vs_profit": -0.2195,
+    "negative_profit_rows": 1871,
+    "negative_profit_total_dollars": -156131.29,
+    "gt_20_rows": 1393,
+    "gt_20_row_share_pct": 13.94,
+    "gt_20_sales_share_pct": 15.79,
+    "gt_20_net_profit": -135376.06,
+    "gt_20_loss_dollars": -138515.24,
+    "gt_20_share_of_all_loss_dollars_pct": 88.72,
+    "gt_20_share_of_all_loss_rows_pct": 72.05
+  },
+  "q3_growth_and_regions": {
+    "sales_2015": 484247.5,
+    "sales_2018": 733215.26,
+    "sales_growth_2015_2018_pct": 51.41,
+    "sales_cagr_pct": 14.83,
+    "profit_2015": 49543.97,
+    "profit_2018": 93439.27,
+    "profit_growth_2015_2018_pct": 88.6,
+    "q4_sales": 878077.56,
+    "q4_sales_share_pct": 38.22,
+    "q4_profit": 110621.66,
+    "q4_profit_share_pct": 38.63,
+    "nov_sales": 352461.07,
+    "feb_sales": 59751.25,
+    "nov_to_feb_ratio": 5.9
+  }
+}
